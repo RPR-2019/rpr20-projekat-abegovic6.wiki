@@ -1,0 +1,28 @@
+Pitanja za projekat:
+
+Tema: Bilješke sa predavanja
+
+	1. Da li bi naziv aplikacije trebao biti "Bilješke sa predavanja" ili neko drugo?
+	2. Treba li aplikaciju striktno ograničiti na predavanja ili se može koristiti i u druge svrhe
+	3. Da li korisnicima aplikacije treba omogućiti registrovanje. Ako da:
+		a. Koja bi sve polja registracija trebala sadržavati (ime, prezime, email, šifru..)
+		b. Da li bi se korisnici razlikovali po korisničkom imenu ili po email adresi
+		c. Koje bi sve restrikcije bile na šifru, na mail, na korisničko ime...
+		d. Da li bi trebalo omogućiti da se aplikaciji može pristupati i kao gost
+		e. Treba li postojati više različitih vrsta korisnika?
+	4. Treba li u aplikaciji omogućiti korištenja dva jezika (engleski i bosanski)
+	5. Što se tiče samog izgleda aplikacije da li biste preferirali neku određenu paletu boja ili neki bitan detalj? Želite li neki defaultnu vrstu fonta? Da li biste htjeli mogućnost da korisnik može birati između više različitih tema (default, dark, light, blue, purple itd) Ako da, možete li malo bolje objasniti na šta bi se trebala obratiti pažnja.
+	6. Pošto je najveći akcenat aplikacije upravo na bilješkama koje bi sve one karakteristike trebale posjedovati:
+		a. Najbitnija stvar je kako bi trebalo grupisati bilješke? (npr. Grupisati bilješke po predmetima, predmete po semestrima ili na neki drugi način)
+		b. Koje bi sve karakteristike trebala sadržavat pojedina bilješka:
+			i. Naziv (koja su ograničenja na naziv, da li se može izostaviti, treba li imati specifičnu dužinu, automatsko veliko slovo itd)
+			ii. Datum (da li treba sadržavati datum zadnjeg editovanja, datum kreiranja, ili se može zadati ručno)
+			iii. Neku specijalu oznaku (Bitno, pitanje, definicija..) Koje tačno bi oznake trebalo omogućiti, te da li korisniku treba omogućiti vlastito kreiranje oznaka. Da li neka bilješka može sadržavati više različitih oznaka. Da li treba omogućiti pregled svih bilješki sa određenom oznakom
+		c. Treba li kreirati neku vrstu editora za formatiranje bilješki (bold, italic, veličina fonta, vrsta fonta, druga boja teksta, enumeracija.. )
+		d. Da li u aplikaciji trebaju biti sadržane samo bilješke ili mogu "to-do" liste, slike itd.
+		e. Treba li omogućiti više vrsta sortiranja bilješki (po nazivu - asc i desc, datumu..). Ako da, koje sve vrste bi trebalo omogućiti
+		f. Treba li ograničiti bilješke na određeni broj karaktera? Da li to korisnik treba moći mijenjati?
+		g. Da li treba ubaciti mogućnost promjene boje neke bilješke?
+		h. Želite li da se bilješka otvara u novom prozoru. Ako da, da li treba omogućiti da u isto vrijeme može biti otvoreno više bilješki?
+		i. Treba li omogućiti automatsko spremanje podataka ili samo ručno?
+	7. Da li bi aplikacija trebala sadržavati "settings" prozor u kojem bi se nalazile neke od prethodno navedenih postavki (promjena jezika, teme, korisnika, promjena imena, korisnickog imena, sifre, promjenu dužine bilješki). Koje bi sve tačno naredbe trebale nalaziti u tom prozoru?
