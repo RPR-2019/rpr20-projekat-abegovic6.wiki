@@ -39,4 +39,6 @@ Odgovori na pitanja:
 
 7. Aplikacija treba sadržavati button settings, a opcije definišite na osnovu mojih odgovora.
 
+Nadam se da će Vam odgovori biti od koristi.
+
 	
