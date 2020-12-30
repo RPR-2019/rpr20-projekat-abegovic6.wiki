@@ -32,8 +32,7 @@ Odgovori na pitanja:
 
 	1. Naziv aplikacije ostavljam Vama na izbor.
 	2. Aplikacija može biti prilagođena bilješkama sa predavanja, časova, vježbi, tutorijala itd..
-	3. Korisnicima treba omogućiti registraciju. Za registraciju su dovoljni ime, prezime, username, password i email. U zavisnosti od toga šta će biti podaci za login (da li username i password, ili email i password) odredite šta se mora razlikovati, da li username mora biti jedinstven ili ipak email.
-Korisničko ime ne smije biti manje od 5 karaktera. Šifra mora imati minimalno 8 karaktera, od kojih su obavezni karakteri: minimalno jedno veliko slovo, minimalno jedan specijalan karakter i minimalno jedan broj. Email mora biti validan. Kako su bilješke individualna stvar, aplikaciji se ne bi trebalo pristupati kao "guest". Vrste korisnika ostavljam Vama na izbor.
+	3. Korisnicima treba omogućiti registraciju. Za registraciju su dovoljni ime, prezime, username, password i email. U zavisnosti od toga šta će biti podaci za login (da li username i password, ili email i password) odredite šta se mora razlikovati, da li username mora biti jedinstven ili ipak email.Korisničko ime ne smije biti manje od 5 karaktera. Šifra mora imati minimalno 8 karaktera, od kojih su obavezni karakteri: minimalno jedno veliko slovo, minimalno jedan specijalan karakter i minimalno jedan broj. Email mora biti validan. Kako su bilješke individualna stvar, aplikaciji se ne bi trebalo pristupati kao "guest". Vrste korisnika ostavljam Vama na izbor.
 	4. Potrebno je omogućiti korištenje aplikacije i na bosanskom i na engleskom jeziku.
 	5. Izgled aplikacije možete odrediti sami, po vašem izboru.
 	6. Potrebno je omogućiti korisniku kreiranje grupa za određene bilješke, tako da korisnik može zadati ime grupe kakvo god on želi. To omogućava korisniku da, prilikom dodavanja bilješke, odredi i kojoj grupi ona pripada. 
